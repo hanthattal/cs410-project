@@ -20,12 +20,6 @@ Load [scouting questions](data/scouting_questions_2025.json) for the queries and
 
 After freezing BM25 settings, run the test queries and grade any unjudged results in the top five using the relevance rule. Articles can earn credit for supporting any substantive part of the answer. Once the top five are judged, divide the number marked `1` by five for each query and average across the 20 test queries. If a query returns fewer than five articles, keep five as the denominator. Keep the answer key out of the ranking inputs.
 
-## Rebuild
+## Dataset snapshot
 
-From the repository root, run this with Python 3.11 or newer, curl, and internet access.
-
-```sh
-python3 backend/build_dataset.py
-```
-
-The collector discovers articles from the team news sitemaps and checks each site's public crawl rules. It validates the article URL, format, publication date, and body before replacing the output. Pass `--output /path/to/dataset.jsonl` to save a copy elsewhere. The public archives can change over time.
+The repository includes the 2025 corpus used by the app and the evaluation. It was collected from official team news sitemaps using season dates and recurring article headlines. See the [dataset coverage and sources](DATASET.md) for the series included for each team.
