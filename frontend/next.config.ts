@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
+import { resolve } from "node:path";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  outputFileTracingRoot: resolve(__dirname, ".."),
+  outputFileTracingIncludes: {
+    "/api/search": ["../backend/data/nfl_scouting_2025.jsonl"],
+    "/api/teams": ["../backend/data/nfl_scouting_2025.jsonl"],
+  },
   experimental: {
     agentFeedback: true,
   },

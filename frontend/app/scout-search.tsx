@@ -104,8 +104,8 @@ export default function ScoutSearch() {
             <h3>{passage.title}</h3>
             <p className="muted">{passage.type} · {passage.source} · <time dateTime={passage.date}>{formatDate(passage.date)}</time></p>
             <p>{passage.excerpt}</p>
-            <Link href={`/demo-sources/${passage.id}`} target="_blank" rel="noopener noreferrer">
-              Open mock source (new tab)
+            <Link href={passage.url} target="_blank" rel="noopener noreferrer">
+              Open source (new tab)
             </Link>
           </article>
         ))}

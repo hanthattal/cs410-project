@@ -1,0 +1,447 @@
+{
+  "split": "dev",
+  "cutoff": 5,
+  "queries": [
+    {
+      "id": "DEV-01",
+      "team_id": "CHI",
+      "question": "what did ben johnson say the bears needed to clean up after the first vikings game?",
+      "expected_answer": "Johnson emphasized eliminating false starts after Chicago drew four against Minnesota. He said the team needed to keep addressing them in practice.",
+      "relevance_rule": "An article is relevant if it explains a specific mistake or adjustment Johnson identified after Week 1.",
+      "results": [
+        {
+          "article_id": "871cbdfd4e80267ea443dc664ad2954e2b7dec4bb98cefd50ff96712138440f3",
+          "title": "5 things that stood out to Ben Johnson in season opener",
+          "url": "https://www.chicagobears.com/news/5-things-that-stood-out-to-ben-johnson-in-season-opener-minnesota-vikings-2025-week-1",
+          "snippet": "After watching tape of Monday night's 27-24 loss to the Vikings, Bears coach Ben Johnson spoke to reporters via Zoom Tuesday about five things that stood out to him. (1) Johnson felt that the Bears put \"some good football on tape,\" but…",
+          "relevant": 1
+        },
+        {
+          "article_id": "8c3536c5a87a86ecd27cc302e8eda38fa3ac6c2c840e63763976106ace3ac5ef",
+          "title": "5 things that stood out to Ben Johnson in Week 3 win",
+          "url": "https://www.chicagobears.com/news/5-things-that-stood-out-to-ben-johnson-in-week-3-win-dallas-cowboys-caleb-williams-defense-2025",
+          "snippet": "After watching tape of Sunday's 31-14 win over the Cowboys, Bears coach Ben Johnson spoke to the media Monday about five things that stood out to him: (1) Johnson was impressed with how the Bears ended the first half. After the defense…",
+          "relevant": 0
+        },
+        {
+          "article_id": "6005eba463e24ae4ebc3f579cfc966d4d4d9721b4eb216d9106ce1195c85e7ea",
+          "title": "5 things that stood out to Bears HC Ben Johnson in Week 9 win",
+          "url": "https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-hc-ben-johnson-in-week-9-win",
+          "snippet": "After watching tape of Sunday's exciting 47-42 win over the Bengals in Cincinnati, Bears coach Ben Johnson on Monday spoke to reporters virtually about five things that stood out to him in the game: (1) Johnson was pleased with the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "ed38b32e3ddebe98a9a2545b0a1287f5f26fcfa85327b90530bedc683a811e8a",
+          "title": "Game Recap: Bears pull out another comeback win, knock off Vikings in Minneapolis",
+          "url": "https://www.chicagobears.com/news/game-recap-bears-pull-out-another-comeback-win-knock-off-vikings-in-minneapolis",
+          "snippet": "MINNEAPOLIS – Another week, another incredible, scintillating, nearly indescribable comeback victory for the Bears. On Sunday in Minnesota, Cairo Santos' 48-yard field goal as time expired lifted the cardiac Bears to a dramatic 19-17 win…",
+          "relevant": 0
+        },
+        {
+          "article_id": "d81d585c151ba0f429a35994eec43900afd2831f148e249dcd3f0436b575caca",
+          "title": "Game Recap: Bears fall to Vikings in season opener",
+          "url": "https://www.chicagobears.com/news/game-recap-bears-fall-to-vikings-in-season-opener-2025-week-1-monday-night-football",
+          "snippet": "J.J McCarthy generated three fourth-quarter touchdowns on two passes and a run to lead the Vikings to a 27-24 win over the Bears in Monday night's season opener at Soldier Field. The Bears led 10-6 at halftime and extended their lead to…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-02",
+      "team_id": "CHI",
+      "question": "how did the bears get their run game going against the eagles?",
+      "expected_answer": "Kyle Monangai and D’Andre Swift split the workload and both topped 100 rushing yards. Chicago finished with 281 rushing yards on Black Friday.",
+      "relevance_rule": "An article is relevant if it explains who drove Chicago's rushing production or how Chicago sustained it on Black Friday.",
+      "results": [
+        {
+          "article_id": "0ff05356f4e87b112af6e0e2c2669e7e39770ef639c7457fb5ed90d0246a61ba",
+          "title": "Game Recap: Bears best Eagles on Black Friday, improve to 9-3",
+          "url": "https://www.chicagobears.com/news/game-recap-bears-best-eagles-on-black-friday-improve-to-9-3",
+          "snippet": "PHILADELPHIA – The Bears offense rushed for 281 yards and two touchdowns and the defense generated two takeaways and permitted just two TDs in an inspiring 24-15 victory over the Eagles in a battle of first-place teams Friday at Lincoln…",
+          "relevant": 1
+        },
+        {
+          "article_id": "19c37f09112b2cb08ff05bb6a4c1ad53c42d84ce09a0379e8edd9b583b2c43e7",
+          "title": "Game Recap: Bears fall to 49ers in primetime shootout",
+          "url": "https://www.chicagobears.com/news/game-recap-bears-fall-to-49ers-in-primetime-shootout-2025-week-17",
+          "snippet": "SANTA CLARA, Calif. – Trailing the 49ers 42-38 late Sunday night at Levi's Stadium, the cardiac Bears were in position to win a game they trailed in the final two minutes for the seventh time this season. They marched the length of the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "375b8186050d3bb527ce1db0821a82fff2640e409f07537207247898c3aad27f",
+          "title": "Game Recap: Bears battle back but fall to Lions in regular-season finale",
+          "url": "https://www.chicagobears.com/news/game-recap-bears-battle-back-but-fall-to-lions-in-regular-season-finale",
+          "snippet": "The Bears concluded a magical regular season with a 19-16 loss to the Lions Sunday at Soldier Field, but the NFC North champions secured the No. 2 seed in the playoffs with Philadelphia's 24-17 home defeat to Washington. As a result, the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "f41d30b334d5ba117ad0f61bb27e6e2ad04d71e8641248d613db9a7ca704a3fb",
+          "title": "5 things we learned from Bears coordinators",
+          "url": "https://www.chicagobears.com/news/5-things-we-learned-from-bears-coordinators-steelers-eagles-2025",
+          "snippet": "Bears coordinators Dennis Allen (defense), Declan Doyle (offense) and Richard Hightower (special teams) spoke to the media Tuesday at Halas Hall. Here are five things we learned from those sessions: (1) Doyle praised rookie Ozzy Trapilo…",
+          "relevant": 0
+        },
+        {
+          "article_id": "2aecc95d8cd1306123dde0c3f8102c133fbeafa7be6872ef154cbff713e6f2ab",
+          "title": "5 things we learned from Bears coordinators",
+          "url": "https://www.chicagobears.com/news/5-things-we-learned-from-bears-coordinators-austin-booker-cj-gardner-johnson-red-zone-offense-cole-kmet",
+          "snippet": "Bears coordinators Dennis Allen (defense), Declan Doyle (offense) and Richard Hightower (special teams) spoke to the media Thursday at Halas Hall. Here are five things we learned from those sessions: (1) Allen is eager to see defensive end…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-03",
+      "team_id": "MIN",
+      "question": "how did the vikings come back against the browns in london?",
+      "expected_answer": "Carson Wentz completed nine straight passes on the winning drive and found Jordan Addison for a 12-yard touchdown with 25 seconds left.",
+      "relevance_rule": "An article is relevant if it describes how Minnesota produced the late comeback, such as the winning drive or the defense giving the offense another chance.",
+      "results": [
+        {
+          "article_id": "c01eedbf5392d210461e8249d0208ae81481eb07bac6b96792134efe6fcc6808",
+          "title": "Vikings vs. Browns Game Observations: Epic Comeback Keeps Minnesota Undefeated in London",
+          "url": "https://www.vikings.com/news/browns-london-game-observations-epic-comeback-win-week-5",
+          "snippet": "LONDON — A frequent tagline of Kevin O'Connell is the important of players being at their best when their best is required. Carson Wentz was absolutely brilliant on Minnesota's final offensive possession behind a makeshift line that became…",
+          "relevant": 1
+        },
+        {
+          "article_id": "b90f3e34efc524f0ae9460cdf07df92c67d1c2f26461202bb5b92947f3b6b936",
+          "title": "Vikings vs. Bengals Game Observations: Returns Rule Day; Carson Wentz Wins Minnesota Debut",
+          "url": "https://www.vikings.com/news/carson-wentz-bengals-game-observations-week-3-2025",
+          "snippet": "MINNEAPOLIS — Vikings returns ruled the day of a dominant 48-10 victory over the Bengals. Christian Darrisaw's, Harrison Smith's and Andrew Van Ginkel's returns were all welcome sights for Minnesota, but Isaiah Rodgers' were truly…",
+          "relevant": 0
+        },
+        {
+          "article_id": "3f502b9c506a0a910b1eb6a0963122ed7ecf400571684da68402dc7c30afc445",
+          "title": "Vikings vs. Falcons Game Observations: Miscues & Injuries Add Up in Loss",
+          "url": "https://www.vikings.com/news/falcons-week-2-game-observations-injuries-errors-loss",
+          "snippet": "MINNEAPOLIS — The Vikings opened their house Sunday night, but the game was played on the Falcons terms. Atlanta won the coin toss, Bijan Robinson ripped runs of 25 and 17 yards on the Falcons first two plays, and the visitors managed the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "f511c9c0d24d4ecee3bb05acbdf841b2339f13bc127e3454ccc259d5ac44ac35",
+          "title": "Vikings vs. Eagles Game Observations: Red Zone Woes & Big Plays Spoil Week 7 Return",
+          "url": "https://www.vikings.com/news/eagles-week-7-game-observations-red-zone-woes-big-plays",
+          "snippet": "MINNEAPOLIS — A combination of red zone struggles by the Vikings and big plays by the Eagles led to a 28-22 win for Philadelphia in Week 7, spoiling Minnesota's return from a Week 6 bye. The Vikings finished 1-for-6 in the red zone,…",
+          "relevant": 0
+        },
+        {
+          "article_id": "e51638ea28dc3ba60a8804938d779e676db6803a6df08de478a69ac15e6f10ae",
+          "title": "Vikings at Lions Game Observations: J.J. McCarthy Unrattled, Defense Impressive in 27-24 Upset Win",
+          "url": "https://www.vikings.com/news/jj-mccarthy-detroit-lions-game-observations-week-9-2025",
+          "snippet": "DETROIT — Third-and-5 with the game on the line, J.J. McCarthy put the dagger on the money to Jalen Nailor. The 16-yard reception by the receiver moved the ball to the Detroit 44 and sent Minnesota into victory formation with a 27-24 upset…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-04",
+      "team_id": "MIN",
+      "question": "what kept the vikings from finishing drives against the eagles?",
+      "expected_answer": "Minnesota got inside the Philadelphia 20 six times and scored only one touchdown. Settling for field goals and missing other red-zone opportunities kept it from finishing drives.",
+      "relevance_rule": "An article is relevant if it identifies red-zone failures, missed chances, or specific plays that stalled Minnesota's drives.",
+      "results": [
+        {
+          "article_id": "f511c9c0d24d4ecee3bb05acbdf841b2339f13bc127e3454ccc259d5ac44ac35",
+          "title": "Vikings vs. Eagles Game Observations: Red Zone Woes & Big Plays Spoil Week 7 Return",
+          "url": "https://www.vikings.com/news/eagles-week-7-game-observations-red-zone-woes-big-plays",
+          "snippet": "MINNEAPOLIS — A combination of red zone struggles by the Vikings and big plays by the Eagles led to a 28-22 win for Philadelphia in Week 7, spoiling Minnesota's return from a Week 6 bye. The Vikings finished 1-for-6 in the red zone,…",
+          "relevant": 1
+        },
+        {
+          "article_id": "3f502b9c506a0a910b1eb6a0963122ed7ecf400571684da68402dc7c30afc445",
+          "title": "Vikings vs. Falcons Game Observations: Miscues & Injuries Add Up in Loss",
+          "url": "https://www.vikings.com/news/falcons-week-2-game-observations-injuries-errors-loss",
+          "snippet": "MINNEAPOLIS — The Vikings opened their house Sunday night, but the game was played on the Falcons terms. Atlanta won the coin toss, Bijan Robinson ripped runs of 25 and 17 yards on the Falcons first two plays, and the visitors managed the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "a50e7c757e782c90c1b2be2c372cd1b3331b979560abfcfe9a898fdb9957a274",
+          "title": "Vikings at Seahawks Game Observations: Defense Battles But Offense Struggles",
+          "url": "https://www.vikings.com/news/seattle-seahawks-game-observations-week-13-defense-battles",
+          "snippet": "SEATTLE — It's tough on the road in the NFL. It's rougher for the Vikings in Seattle. And it's even more so when a QB makes his first NFL start. The situational trio added up to a 26-0 loss by Minnesota on Sunday in Week 13. The Vikings…",
+          "relevant": 0
+        },
+        {
+          "article_id": "ada825a0a06052f66abff75bfe4e5c6b060e14030721efcb1a4cc67adac83a1e",
+          "title": "Vikings at Bears Game Observations: J.J. McCarthy’s 3 Total TDs & Minnesota Momentum Shift Spark Comeback Win",
+          "url": "https://www.vikings.com/news/jj-mccarthy-debut-comeback-win-bears-game-observations",
+          "snippet": "CHICAGO — J.J. McCarthy's NFL debut wasn't perfect, but the fourth quarter was worthy of display in an art museum (traditional or contemporary — take your pick). The second-year quarterback withstood the emotions of returning to his…",
+          "relevant": 0
+        },
+        {
+          "article_id": "301db3291a7f651e182ed51904da77515bbd814ca0f766e6d5a65c120d32fc04",
+          "title": "Vikings vs. Ravens Game Observations: Third-Down INT Provides Turning Point",
+          "url": "https://www.vikings.com/news/baltimore-ravens-game-observations-interceptions-week-10-2025",
+          "snippet": "MINNEAPOLIS — Seventeen, plus five, then four meant the Vikings at the ball at 50 on the opening drive of the second half. Facing third-and-less-than-1, the Vikings opted for a deep pass from J.J. McCarthy to Justin Jefferson, but it was…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-05",
+      "team_id": "SEA",
+      "question": "how did seattle get so much pressure on the jaguars?",
+      "expected_answer": "Seattle's front produced seven sacks and 16 quarterback hits. Byron Murphy II and DeMarcus Lawrence had two sacks each.",
+      "relevance_rule": "An article is relevant if it identifies how Seattle's front pressured Trevor Lawrence or which pass rushers created problems.",
+      "results": [
+        {
+          "article_id": "185f76df5f5efe74a53102eb7f8688c689d98bc4ba82f4113a6abdaabd14a627",
+          "title": "Rapid Reactions: Seahawks Defensive Front Leads The Way In Win Over Jaguars",
+          "url": "https://www.seahawks.com/news/2025-week-6-rapid-reactions-seahawks-defensive-front-leads-the-way-in-win-over-jaguars",
+          "snippet": "JACKSONVILLE—The Seahawks won their ninth consecutive road game on Sunday, beating the Jaguars 20-12 at EverBank Stadium to improve their record to 4-2. Leading the way for the Seahawks was a defensive front that produced seven sacks while…",
+          "relevant": 1
+        },
+        {
+          "article_id": "9cac65a2333637a172c9c902f42341a844a4880ede2b2551ce1c15ac2bf9be13",
+          "title": "What The Seahawks Said Following Their 20-12 Win At The Jaguars",
+          "url": "https://www.seahawks.com/news/what-the-seahawks-said-following-their-20-12-win-at-the-jaguars",
+          "snippet": "Featuring postgame quotes from the following: Head Coach Mike Macdonald It was a great win. Jacksonville's a really good team. They've been playing really well. You go back to process all the time, and I think we nailed our process this…",
+          "relevant": 1
+        },
+        {
+          "article_id": "6abb524765bad1b1ed44323f2ddf200dfa487d41d28f737ca8123047e93f5a0a",
+          "title": "Rapid Reactions: Seahawks Dominate In Second Half To Earn 31-17 Win Over Steelers",
+          "url": "https://www.seahawks.com/news/2025-week-2-rapid-reactions-seahawks-dominate-in-second-half-to-earn-31-17-win-over-steelers",
+          "snippet": "PITTSBURGH—The Seahawks were the dominant team on the stat sheet in the first half of Sunday's game, but trailed by a touchdown thanks to two costly turnovers that led to 11 Pittsburgh points. In the second half, however, the Seahawks took…",
+          "relevant": 0
+        },
+        {
+          "article_id": "09053962c830e71761e231ed5b75bbe3b4aca60d60c2ebca80f532085cf419e8",
+          "title": "What The Seahawks Said Following Their 26-0 Win Vs. The Vikings",
+          "url": "https://www.seahawks.com/news/what-the-seahawks-said-following-their-26-0-win-vs-the-vikings",
+          "snippet": "Featuring postgame quotes from the following: Head Coach Mike Macdonald Great team win. Great atmosphere. 12s were rocking. Just really proud of our team. You know, we're just really doubling down on our process every week and really…",
+          "relevant": 0
+        },
+        {
+          "article_id": "da6d3150e75139dd7939e1817a13691e40905474853a5e9cf7ff24b2d1dce7b3",
+          "title": "What The Seahawks Said Following Their 38-35 Loss Vs. The Buccaneers",
+          "url": "https://www.seahawks.com/news/what-the-seahawks-said-following-their-38-35-loss-vs-the-buccaneers",
+          "snippet": "Featuring postgame quotes from the following: Head Coach Mike Macdonald Obviously very disappointed. Our guys played extremely hard. Fought all the way to the end, but I told the team, look, this game is my responsibility. You got to give…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-06",
+      "team_id": "SEA",
+      "question": "what went wrong for darnold in the first rams game?",
+      "expected_answer": "Darnold threw four interceptions. Two left the Rams with short fields that they turned into touchdowns.",
+      "relevance_rule": "An article is relevant if it explains the interceptions or describes the decisions, coverage, or pressure behind them.",
+      "results": [
+        {
+          "article_id": "9cac65a2333637a172c9c902f42341a844a4880ede2b2551ce1c15ac2bf9be13",
+          "title": "What The Seahawks Said Following Their 20-12 Win At The Jaguars",
+          "url": "https://www.seahawks.com/news/what-the-seahawks-said-following-their-20-12-win-at-the-jaguars",
+          "snippet": "Featuring postgame quotes from the following: Head Coach Mike Macdonald It was a great win. Jacksonville's a really good team. They've been playing really well. You go back to process all the time, and I think we nailed our process this…",
+          "relevant": 0
+        },
+        {
+          "article_id": "ecdca1eef9556d5fc00e2f0c42b22f77ab44b585a2dd26b156ad620cb20ebbcd",
+          "title": "Rapid Reactions: Seahawks Take Over First Place In The NFC West With A Stunning Comeback Win Over the Rams",
+          "url": "https://www.seahawks.com/news/2025-week-16-rapid-reactions-seahawks-take-over-first-place-in-the-nfc-west-with-a-stunning-comeback-win-over-the-rams",
+          "snippet": "This one lived up to the hype. The Seahawks and Rams came into Thursday night's game with matching 11-3 records and looking very much like two of the best, if not the best, teams in the NFL, and in front of a prime-time audience, the two…",
+          "relevant": 1
+        },
+        {
+          "article_id": "09053962c830e71761e231ed5b75bbe3b4aca60d60c2ebca80f532085cf419e8",
+          "title": "What The Seahawks Said Following Their 26-0 Win Vs. The Vikings",
+          "url": "https://www.seahawks.com/news/what-the-seahawks-said-following-their-26-0-win-vs-the-vikings",
+          "snippet": "Featuring postgame quotes from the following: Head Coach Mike Macdonald Great team win. Great atmosphere. 12s were rocking. Just really proud of our team. You know, we're just really doubling down on our process every week and really…",
+          "relevant": 0
+        },
+        {
+          "article_id": "6d3c05fac522e1bb20354c6d4b06e5958f47a291e138d914361cae2dfd9c341d",
+          "title": "Rapid Reactions: Turnover Prove Costly In Seahawks Loss To Rams",
+          "url": "https://www.seahawks.com/news/2025-week-11-rapid-reactions-turnover-prove-costly-in-seahawks-loss-to-rams",
+          "snippet": "INGLEWOOD—As bleak as things looked for the Seahawks after Sam Darnold's fourth interception of the game, they were able to keep fighting and nearly stage a dramatic comeback. Thanks to a defense that kept getting big stops, and…",
+          "relevant": 1
+        },
+        {
+          "article_id": "313c3cb320026c8c088ef6440b945e851d2a78bda7934924238e3c8ebc415ed5",
+          "title": "Rapid Reactions: The Seahawks Are Super Bowl Bound After A 31-27 Win Over The Rams",
+          "url": "https://www.seahawks.com/news/2025-nfc-championship-seahawks-rams-rapid-reactions",
+          "snippet": "The Seahawks are heading back to the Super Bowl for the first time in 11 years thanks to a thrilling 31-27 win over the Los Angeles Rams. Just like the previous two meetings between the Rams and Seahawks, this one was a thriller, with the…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-07",
+      "team_id": "GB",
+      "question": "how did the packers move the ball when the lions were focused on stopping josh jacobs?",
+      "expected_answer": "Detroit stacked the box and used single-high looks to limit Jacobs. Jordan Love took advantage through the air with explosive completions.",
+      "relevance_rule": "An article is relevant if it connects Detroit's focus on Jacobs to how Jordan Love and the receivers moved the ball in Week 1.",
+      "results": [
+        {
+          "article_id": "e9c1a51f8250f33ea4b6e70dbfced1c517f8381d8b26a1106a131b8953d6aa86",
+          "title": "Game notes: Explosive plays win the day for Packers’ passing game",
+          "url": "https://www.packers.com/news/game-notes-explosive-plays-win-the-day-for-packers-passing-game-week-1-2025",
+          "snippet": "GREEN BAY – The Detroit Lions weren't going to let Josh Jacobs beat them. So, the Packers' passing game did instead. With Detroit committed to stacking the box against Green Bay's Pro Bowl running back with single-high safety looks, Green…",
+          "relevant": 1
+        },
+        {
+          "article_id": "d0db95c0ea4872373d5c007a57906aff0d77dac22440fbf2f8e141f827e1f45c",
+          "title": "Game notes: Tucker Kraft’s injury hits home for Packers’ locker room",
+          "url": "https://www.packers.com/news/game-notes-tucker-kraft-s-injury-hits-home-for-packers-locker-room-week-9-2025",
+          "snippet": "GREEN BAY – The word Rashan Gary uttered at the sight of Tucker Kraft laying on the field is one that need not be repeated. But it perfectly summed up the Packers' reaction to seeing their star tight end going down with a knee injury early…",
+          "relevant": 0
+        },
+        {
+          "article_id": "1b71ff6373b4b6053edbab28a80894d062b6493e3cf7d5304e8c9c55cfd55cf2",
+          "title": "Game recap: 5 takeaways from Packers’ Thanksgiving win over Lions",
+          "url": "https://www.packers.com/news/game-recap-5-takeaways-from-packers-thanksgiving-win-over-lions-week-13-2025",
+          "snippet": "DETROIT – The Packers went into Ford Field and ruined the Lions' Thanksgiving with a 31-24 victory Thursday. Here are five takeaways from the big triumph: The Packers won the fourth-down battle all game, starting with the offense in the…",
+          "relevant": 0
+        },
+        {
+          "article_id": "4dc507fc8bcabd2b38206c36cdcacb59b4255a5d9ec7ad67ec5be46ddaf792f8",
+          "title": "Rapid reaction: New year, new narrative for these Packers",
+          "url": "https://www.packers.com/news/rapid-reaction-new-year-new-narrative-for-these-packers-week-2-2025",
+          "snippet": "GREEN BAY – Well, last year's narrative got put to bed quickly. In five days, to be exact. After the 2024 season wrapped up, the Packers were pegged as the team that couldn't beat the NFC heavyweights. They lost twice each to the Lions,…",
+          "relevant": 0
+        },
+        {
+          "article_id": "016c3543ecd03210afb180e25615e7af8f80cfe65682449876e16f8440dd5aec",
+          "title": "Rapid reaction: Prioritizing health for playoffs, Packers now get ‘clean slate’",
+          "url": "https://www.packers.com/news/rapid-reaction-prioritizing-health-for-playoffs-packers-now-get-clean-slate-week-18-2025-season",
+          "snippet": "MINNEAPOLIS – Matt LaFleur didn't want to enter the playoffs on a four-game losing streak, but the head coach had a choice to make. He chose to prioritize his team's health over any potential momentum that could be gained in a…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-08",
+      "team_id": "GB",
+      "question": "why did the packers offense struggle against the eagles?",
+      "expected_answer": "Sacks, a lost fumble, penalties, and failed fourth downs interrupted drives. A late fourth-and-1 run was stopped before Green Bay could get into tying field-goal range.",
+      "relevance_rule": "An article is relevant if it identifies pressures, turnovers, stalled drives, or other specific reasons Green Bay struggled to score.",
+      "results": [
+        {
+          "article_id": "11b432815234fbbd84b94f7535db69e87723a3356bdf7f2f45f0ea775f9823e7",
+          "title": "Rapid reaction: Defensive efforts ‘wasted’ by offensive struggles",
+          "url": "https://www.packers.com/news/rapid-reaction-defensive-efforts-wasted-by-offensive-struggles-week-10-2025",
+          "snippet": "GREEN BAY – The numbers jump off the page: 13, 16 and 10. Those are the opposing point totals in the Packers' three losses this season, following Monday night's aggravating 10-7 home defeat at the hands of the Eagles. That's 39 points…",
+          "relevant": 1
+        },
+        {
+          "article_id": "138b46427d16c37a35feaf5f330c8906a0807878929500f98e67179f40b11934",
+          "title": "Game notes: Packers looking for answers with their run game",
+          "url": "https://www.packers.com/news/game-notes-packers-looking-for-answers-with-their-run-game-week-10-2025",
+          "snippet": "GREEN BAY – A wave of disappointment hit Josh Jacobs as the Packers running back stood near his locker Monday night and recapped the team's 10-7 loss to the Philadelphia Eagles. Like its two earlier defeats this season, Green Bay's offense…",
+          "relevant": 1
+        },
+        {
+          "article_id": "d91ae3aec15ffe7579f0d612d5ac292cc074482f86f2f8237c7c8b4b8cd20814",
+          "title": "Game recap: 5 takeaways from Packers’ loss to Eagles",
+          "url": "https://www.packers.com/news/game-recap-5-takeaways-from-packers-loss-to-eagles-week-10-2025",
+          "snippet": "GREEN BAY – The Packers struggled mightily on offense for a second straight home game and lost as a result, this time 10-7 to the defending Super Bowl champion Eagles on Monday Night Football at Lambeau Field. Here are five takeaways from…",
+          "relevant": 1
+        },
+        {
+          "article_id": "529f2f84d3130f8039121c53bac7581a2b74f908f5bd679961b89450f0209bc8",
+          "title": "Game recap: 5 takeaways from Packers’ walk-off loss to Browns",
+          "url": "https://www.packers.com/news/game-recap-5-takeaways-from-packers-walk-off-loss-to-browns-week-3-2025",
+          "snippet": "CLEVELAND – The Packers let one get away Sunday at Huntington Bank Field, blowing a 10-point lead in the fourth quarter and losing on a walk-off field goal to the Browns, 13-10. Here are five takeaways from the frustrating defeat that…",
+          "relevant": 0
+        },
+        {
+          "article_id": "4dc507fc8bcabd2b38206c36cdcacb59b4255a5d9ec7ad67ec5be46ddaf792f8",
+          "title": "Rapid reaction: New year, new narrative for these Packers",
+          "url": "https://www.packers.com/news/rapid-reaction-new-year-new-narrative-for-these-packers-week-2-2025",
+          "snippet": "GREEN BAY – Well, last year's narrative got put to bed quickly. In five days, to be exact. After the 2024 season wrapped up, the Packers were pegged as the team that couldn't beat the NFC heavyweights. They lost twice each to the Lions,…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-09",
+      "team_id": "NE",
+      "question": "how did the patriots slow down josh allen in the first bills game?",
+      "expected_answer": "New England played substantial man coverage and often kept a single high safety, giving it an extra defender against the run. Marcus Jones broke up a key third-down pass and intercepted Allen in the red zone.",
+      "relevance_rule": "An article is relevant if it explains a coverage, matchup, or run-defense choice New England used against Buffalo in Week 5.",
+      "results": [
+        {
+          "article_id": "570cdeb94cafd5e6daf3dc536836d7a9d6ece15121b79931e5d2dbbd30d1a7a7",
+          "title": "After Further Review: Breaking Down QB Drake Maye and the Patriots Breakout Performance vs. the Bills in Week 5",
+          "url": "https://www.patriots.com/news/after-further-review-breaking-down-qb-drake-maye-and-the-patriots-breakout-performance-vs-the-bills-in-week-5",
+          "snippet": "To those who saw Sunday night's signature win for the Patriots over the Bills in Buffalo as a breakout performance for second-year QB Drake Maye, welcome to the party. Last week, we wrote that Maye was making the year-two leap right before…",
+          "relevant": 1
+        },
+        {
+          "article_id": "bfcec4fa80aafa339a47efd6ef5b4774463b4a8db3cc67151b8bc3ed16fec064",
+          "title": "After Further Review: Breaking Down QB Drake Maye, the Patriots Defense and Quick-Hit Film Notes From Sunday’s Loss to the Bills",
+          "url": "https://www.patriots.com/news/after-further-review-breaking-down-qb-drake-maye-the-patriots-defense-and-quick-hit-film-notes-from-sunday-s-loss-to-the-bills",
+          "snippet": "The loss to the Bills will elicit all sorts of negative reactions despite the Patriots losing their first game in 83 days, ending a 10-game winning streak that has New England sitting at 11-3 and still atop the AFC East. Sunday's game was…",
+          "relevant": 0
+        },
+        {
+          "article_id": "d1521d7c79ae5f1ed51b2aa136b24938793cdf8f24e51400eb6461c51cdb7268",
+          "title": "Game Observations: 8 Takeaways From the Patriots Victory Over the Bills in Week 5",
+          "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-victory-over-the-bills-in-week-5",
+          "snippet": "Orchard Park, NY – The Patriots have their first signature win under head coach Mike Vrabel, an epic 23-20 victory over the Buffalo Bills at Highmark Stadium on Sunday night. Where do we begin? First of all, what a freaking football game.…",
+          "relevant": 1
+        },
+        {
+          "article_id": "cd49dd7547676db3922a4c6e8a89e1cd62f5906225e8b5ec845f929f8a0b2972",
+          "title": "New England Patriots Postgame Quotes 12/14",
+          "url": "https://www.patriots.com/news/new-england-patriots-postgame-quotes-12-14",
+          "snippet": "HEAD COACH MIKE VRABEL Postgame Press Conference Sunday, December 14, 2025 Q: Just what was the biggest difference that you saw in the first half versus the second half? MV: I mean, we weren't able to get any stops. When we had an…",
+          "relevant": 0
+        },
+        {
+          "article_id": "393c9897fdc35acbbd8ed71dfe7bc8295f231e19bb74261b132b472daeda584f",
+          "title": "Game Observations: 8 Takeaways From the Patriots Loss to the Bills in Week 15",
+          "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-loss-to-the-bills-in-week-15",
+          "snippet": "Foxborough, MA — The Patriots let an opportunity to clinch the AFC East slip away in a 35-31 loss to the Bills at Gillette Stadium, and that one stings. New England was starting to taste the division title when they led by as many as 21…",
+          "relevant": 0
+        }
+      ]
+    },
+    {
+      "id": "DEV-10",
+      "team_id": "NE",
+      "question": "what did the patriots change on offense to come back against the ravens?",
+      "expected_answer": "Maye attacked downfield, completing four of five deep passes for 111 yards. Stefon Diggs beat man coverage on several gains, and Rhamondre Stevenson scored the go-ahead touchdown on a 21-yard run.",
+      "relevance_rule": "An article is relevant if it identifies passing, protection, personnel, or play-calling choices that helped New England rally.",
+      "results": [
+        {
+          "article_id": "dc81d0b0438d73941c833aadb87975b159f13b41fa5c10dcff4b0b593269d39f",
+          "title": "Game Observations: 8 Takeaways From the Patriots Victory Over the Ravens on Sunday Night Football in Week 16",
+          "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-victory-over-the-ravens-on-sunday-night-football-in-week-16",
+          "snippet": "Baltimore, Md. – The Patriots are headed back to the postseason after a 28-24 victory over the Ravens at M&T Bank Stadium, a statement win in prime time on Sunday Night Football. Although there will be columns written about the sloppiness…",
+          "relevant": 1
+        },
+        {
+          "article_id": "004774dac69ca4283270f77c694041c2ba7a676317a45912faae5e57bb763985",
+          "title": "New England Patriots Postgame Quotes 12/21",
+          "url": "https://www.patriots.com/news/new-england-patriots-postgame-quotes-12-21-x0264",
+          "snippet": "HEAD COACH MIKE VRABEL Postgame Press Conference Sunday, December 21, 2025 On how it was getting in to the playoffs with a win like this: \"I think it was good to be in a game like this where we battled, and it was tied, and we got down,…",
+          "relevant": 1
+        },
+        {
+          "article_id": "0ddeb9b167692f7f978969494b233d8b0c6fdbc1b92b7bbfedc8091c2c7f2530",
+          "title": "After Further Review: Breaking Down QB Drake Maye, the Patriots Defense and Quick-Hit Film Notes From the Comeback Win Over the Ravens",
+          "url": "https://www.patriots.com/news/after-further-review-breaking-down-qb-drake-maye-the-patriots-defense-and-quick-hit-film-notes-from-the-comeback-win-over-the-ravens",
+          "snippet": "The Patriots are playoff-bound after completing an impressive fourth-quarter comeback to earn a 28-24 victory over the Ravens in Baltimore on Sunday night. Offensively, New England's performance was inconsistent in the first three…",
+          "relevant": 1
+        },
+        {
+          "article_id": "3b328ad0aa1df85acba8ef1eacb3bb5d5cf2287ee458ac4d1422a780b0e53531",
+          "title": "Transcript: Head Coach Mike Vrabel Press Conference 12/17",
+          "url": "https://www.patriots.com/news/transcript-head-coach-mike-vrabel-press-conference-12-17",
+          "snippet": "PATRIOTS HEAD COACH MIKE VRABEL PRESS CONFERENCE December 17, 2025 Q: You put an emphasis on learning and the experience of the Buffalo game, and I was wondering if you learned something about your offensive play calling that might impact…",
+          "relevant": 0
+        },
+        {
+          "article_id": "e533254036a4c0ddc099ac4707a04737f4b1bf9f2bece25b3958e2e19de91490",
+          "title": "Game Observations: 8 Takeaways From the Patriots Win Over the Giants on Monday Night Football in Week 13",
+          "url": "https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-win-over-the-giants-on-monday-night-football-in-week-13",
+          "snippet": "Foxborough, MA — The Patriots cruised into their much-deserved bye week with a 33-15 victory over the Giants at Gillette Stadium on Monday night. Patriots head coach Mike Vrabel has several phrases that have caught on in the locker room.…",
+          "relevant": 0
+        }
+      ]
+    }
+  ],
+  "reviewed_by": "Human relevance review"
+}

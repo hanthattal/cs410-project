@@ -1,3 +1,5 @@
+import type { SearchResult } from "@/lib/search/bm25";
+
 export const teams = {
   ari: "Arizona Cardinals",
   atl: "Atlanta Falcons",
@@ -108,24 +110,24 @@ export const mockPassages: Passage[] = [
   },
 ];
 
-const commonWords = new Set(
-  "a an and are at be can do does for from how in is it of on or respond the their them they to use was were what when where which who why with work".split(" "),
-);
-
-function words(text: string): string[] {
-  return text.toLowerCase().match(/[a-z0-9]+/g) ?? [];
-}
-
-// Replace this adapter with an API request when real evidence is available.
 export async function searchPassages(team: Team, question: string) {
-  await new Promise<void>((resolve) => setTimeout(resolve, 250));
-  const query = words(question).filter((word) => !commonWords.has(word));
+  const params = new URLSearchParams({ team_id: team, q: question });
+  const response = await fetch(`/api/search?${params}`);
+  if (response.status === 400 || response.status === 404) return [];
+  if (!response.ok) throw new Error(`Search returned HTTP ${response.status}.`);
 
-  return mockPassages.filter((passage) => {
-    if (passage.team !== team) return false;
-    const terms = words(`${passage.topic} ${passage.title} ${passage.excerpt}`);
-    return query.some((word) => terms.includes(word));
-  });
+  const { results } = (await response.json()) as { results: SearchResult[] };
+  return results.map((article) => ({
+    id: article.id,
+    title: article.title,
+    type: article.article_type === "game_recap"
+      ? "Game recap"
+      : ["press_conference", "postgame_quotes"].includes(article.article_type) ? "Interview" : "Article",
+    source: new URL(article.url).hostname.replace(/^www\./, ""),
+    date: article.published_at,
+    excerpt: article.snippet,
+    url: article.url,
+  }));
 }
 
 export function formatDate(date: string) {

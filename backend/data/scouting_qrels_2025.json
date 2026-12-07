@@ -1,0 +1,212 @@
+{
+  "DEV-01": {
+    "expected_answer": "Johnson emphasized eliminating false starts after Chicago drew four against Minnesota. He said the team needed to keep addressing them in practice.",
+    "relevance_rule": "An article is relevant if it explains a specific mistake or adjustment Johnson identified after Week 1.",
+    "judgments": {
+      "871cbdfd4e80267ea443dc664ad2954e2b7dec4bb98cefd50ff96712138440f3": 1
+    }
+  },
+  "DEV-02": {
+    "expected_answer": "Kyle Monangai and D’Andre Swift split the workload and both topped 100 rushing yards. Chicago finished with 281 rushing yards on Black Friday.",
+    "relevance_rule": "An article is relevant if it explains who drove Chicago's rushing production or how Chicago sustained it on Black Friday.",
+    "judgments": {
+      "0ff05356f4e87b112af6e0e2c2669e7e39770ef639c7457fb5ed90d0246a61ba": 1
+    }
+  },
+  "DEV-03": {
+    "expected_answer": "Carson Wentz completed nine straight passes on the winning drive and found Jordan Addison for a 12-yard touchdown with 25 seconds left.",
+    "relevance_rule": "An article is relevant if it describes how Minnesota produced the late comeback, such as the winning drive or the defense giving the offense another chance.",
+    "judgments": {
+      "c01eedbf5392d210461e8249d0208ae81481eb07bac6b96792134efe6fcc6808": 1
+    }
+  },
+  "DEV-04": {
+    "expected_answer": "Minnesota got inside the Philadelphia 20 six times and scored only one touchdown. Settling for field goals and missing other red-zone opportunities kept it from finishing drives.",
+    "relevance_rule": "An article is relevant if it identifies red-zone failures, missed chances, or specific plays that stalled Minnesota's drives.",
+    "judgments": {
+      "f511c9c0d24d4ecee3bb05acbdf841b2339f13bc127e3454ccc259d5ac44ac35": 1
+    }
+  },
+  "DEV-05": {
+    "expected_answer": "Seattle's front produced seven sacks and 16 quarterback hits. Byron Murphy II and DeMarcus Lawrence had two sacks each.",
+    "relevance_rule": "An article is relevant if it identifies how Seattle's front pressured Trevor Lawrence or which pass rushers created problems.",
+    "judgments": {
+      "185f76df5f5efe74a53102eb7f8688c689d98bc4ba82f4113a6abdaabd14a627": 1
+    }
+  },
+  "DEV-06": {
+    "expected_answer": "Darnold threw four interceptions. Two left the Rams with short fields that they turned into touchdowns.",
+    "relevance_rule": "An article is relevant if it explains the interceptions or describes the decisions, coverage, or pressure behind them.",
+    "judgments": {
+      "6d3c05fac522e1bb20354c6d4b06e5958f47a291e138d914361cae2dfd9c341d": 1
+    }
+  },
+  "DEV-07": {
+    "expected_answer": "Detroit stacked the box and used single-high looks to limit Jacobs. Jordan Love took advantage through the air with explosive completions.",
+    "relevance_rule": "An article is relevant if it connects Detroit's focus on Jacobs to how Jordan Love and the receivers moved the ball in Week 1.",
+    "judgments": {
+      "e9c1a51f8250f33ea4b6e70dbfced1c517f8381d8b26a1106a131b8953d6aa86": 1
+    }
+  },
+  "DEV-08": {
+    "expected_answer": "Sacks, a lost fumble, penalties, and failed fourth downs interrupted drives. A late fourth-and-1 run was stopped before Green Bay could get into tying field-goal range.",
+    "relevance_rule": "An article is relevant if it identifies pressures, turnovers, stalled drives, or other specific reasons Green Bay struggled to score.",
+    "judgments": {
+      "d91ae3aec15ffe7579f0d612d5ac292cc074482f86f2f8237c7c8b4b8cd20814": 1
+    }
+  },
+  "DEV-09": {
+    "expected_answer": "New England played substantial man coverage and often kept a single high safety, giving it an extra defender against the run. Marcus Jones broke up a key third-down pass and intercepted Allen in the red zone.",
+    "relevance_rule": "An article is relevant if it explains a coverage, matchup, or run-defense choice New England used against Buffalo in Week 5.",
+    "judgments": {
+      "570cdeb94cafd5e6daf3dc536836d7a9d6ece15121b79931e5d2dbbd30d1a7a7": 1
+    }
+  },
+  "DEV-10": {
+    "expected_answer": "Maye attacked downfield, completing four of five deep passes for 111 yards. Stefon Diggs beat man coverage on several gains, and Rhamondre Stevenson scored the go-ahead touchdown on a 21-yard run.",
+    "relevance_rule": "An article is relevant if it identifies passing, protection, personnel, or play-calling choices that helped New England rally.",
+    "judgments": {
+      "0ddeb9b167692f7f978969494b233d8b0c6fdbc1b92b7bbfedc8091c2c7f2530": 1
+    }
+  },
+  "TEST-01": {
+    "expected_answer": "Chicago trailed 21–3 at halftime. The defense forced second-half stops, and Caleb Williams kept a late scoring drive alive by finding Rome Odunze on fourth-and-8 before Chicago scored the final 15 points.",
+    "relevance_rule": "An article is relevant if it explains how Chicago erased the deficit or identifies key second-half drives, defensive stops, or adjustments in the wild-card game.",
+    "judgments": {
+      "5df7c2ccd37d792c820f4c71c0be4cc7c577f18c9df5c3625fefdbeb2a93136b": 1
+    }
+  },
+  "TEST-02": {
+    "expected_answer": "D’Marco Jackson deflected and caught a Shedeur Sanders pass, Jaylon Johnson took another pass away from Jerry Jeudy in the end zone, and C.J. Gardner-Johnson added a third interception.",
+    "relevance_rule": "An article is relevant if it identifies the plays, players, or pressure that led to Cleveland's turnovers.",
+    "judgments": {
+      "8df189d13d8836002a0ee7ce72f866d8d5a798f4b557e275b0b347d9205471f5": 1
+    }
+  },
+  "TEST-03": {
+    "expected_answer": "Ben Johnson credited a mostly clean pocket. Williams usually stayed in it, delivered on time, and took no sacks while throwing four touchdown passes.",
+    "relevance_rule": "An article is relevant if it discusses Williams escaping pressure, extending plays, taking or avoiding sacks, or throwing under pressure against Dallas.",
+    "judgments": {
+      "8c3536c5a87a86ecd27cc302e8eda38fa3ac6c2c840e63763976106ace3ac5ef": 1
+    }
+  },
+  "TEST-04": {
+    "expected_answer": "There is game-level evidence. Kyle Monangai's 11-yard run on third-and-3 in overtime against Green Bay sustained the winning drive. This example alone cannot establish a season-wide trend.",
+    "relevance_rule": "An article is relevant if it describes Chicago's rushing efficiency or a meaningful rushing sequence in the fourth quarter or overtime. A full-game rushing total alone is insufficient.",
+    "judgments": {
+      "ab1c54b83d4c53fc1e37004364b6c2862cb16d6c04bba15690c70d980e6866d6": 1
+    }
+  },
+  "TEST-05": {
+    "expected_answer": "Yes, the Vikings were blitz-heavy through the lead-up to the Week 9 Detroit game. They blitzed on 44.3% of plays entering that game, second in the NFL at that point.",
+    "relevance_rule": "An article is relevant if it gives a blitz rate, describes a specific blitz or pressure package, or explains when Minnesota sent extra rushers. Sacks alone are insufficient.",
+    "judgments": {
+      "e51638ea28dc3ba60a8804938d779e676db6803a6df08de478a69ac15e6f10ae": 1
+    }
+  },
+  "TEST-06": {
+    "expected_answer": "Harrison Smith blitzed and sacked Goff and also intercepted him. Byron Murphy undercut another throw, and Andrew Van Ginkel forced a Goff fumble.",
+    "relevance_rule": "An article is relevant if it connects Minnesota's pressure, coverage, or forced turnovers to Goff's performance in the Christmas game.",
+    "judgments": {
+      "2d724e4163c78e41a4621ed5a949aa58469332129b0c078d1b8a156ca7c9fdd5": 1
+    }
+  },
+  "TEST-07": {
+    "expected_answer": "Max Brosmer threw four interceptions and was sacked four times. Seattle returned one interception for a touchdown, and Minnesota finished with zero points.",
+    "relevance_rule": "An article is relevant if it explains Minnesota's turnovers, quarterback play, protection, or trouble sustaining drives against Seattle.",
+    "judgments": {
+      "a50e7c757e782c90c1b2be2c372cd1b3331b979560abfcfe9a898fdb9957a274": 1
+    }
+  },
+  "TEST-08": {
+    "expected_answer": "Jones had 85 yards on 21 carries and added two catches for eight yards. He also helped spring J.J. McCarthy's touchdown run with a block.",
+    "relevance_rule": "An article is relevant if it gives Jones's usage or production, or describes his role in Minnesota's drives or scoring.",
+    "judgments": {
+      "b2138f33eedc9d5a8b8f32a3cc8be2a741814d1fc07566d249633982343e4bd0": 1
+    }
+  },
+  "TEST-09": {
+    "expected_answer": "Seattle forced five takeaways, including two Ernest Jones IV interceptions and his 85-yard pick-six. The pressure and turnovers kept Minnesota scoreless.",
+    "relevance_rule": "An article is relevant if it explains the defensive pressure, turnovers, or other stops that kept Minnesota scoreless.",
+    "judgments": {
+      "0f4233f2b1f3591916aa2e275b4fa257ca77ad094a5d0491ca987286f14987f5": 1
+    }
+  },
+  "TEST-10": {
+    "expected_answer": "Rashid Shaheed's 58-yard punt return sparked the comeback. Seattle used two-point conversions to tie the game, then won in overtime.",
+    "relevance_rule": "An article is relevant if it explains key plays or decisions in Seattle's Week 16 comeback, such as the punt return, two-point conversions, or overtime drive.",
+    "judgments": {
+      "ecdca1eef9556d5fc00e2f0c42b22f77ab44b585a2dd26b156ad620cb20ebbcd": 1
+    }
+  },
+  "TEST-11": {
+    "expected_answer": "Smith-Njigba led Seattle with eight catches for 129 yards, including 119 first-half yards.",
+    "relevance_rule": "An article is relevant if it gives his receiving production or describes plays that show how he contributed to the offense.",
+    "judgments": {
+      "8f19ee35907fba598e89751e0d4d54c217276bc49945db57e21422dbe7acc424": 1
+    }
+  },
+  "TEST-12": {
+    "expected_answer": "Seattle sacked Maye six times and forced three turnovers, including Uchenna Nwosu's pick-six. New England punted on its first eight full possessions.",
+    "relevance_rule": "An article is relevant if it explains Seattle's pass rush, coverage, or takeaways and how they affected Maye.",
+    "judgments": {
+      "e0530bcf5122fe59d30fe864034beca5eb99aad3ab8c15732c3d492feb49cda8": 1
+    }
+  },
+  "TEST-13": {
+    "expected_answer": "Chicago brought more edge blitzes in the second half, and Green Bay struggled to pick them up. Its first four second-half possessions produced one first down, leaving the defense on the field.",
+    "relevance_rule": "An article is relevant if it explains how Green Bay lost its lead, including offensive stalls, missed kicks, or defensive lapses.",
+    "judgments": {
+      "0337b859caec1778f357aa58bbf0059d7830cae8b2db1cbebc6d9c31d5ec1094": 1
+    }
+  },
+  "TEST-14": {
+    "expected_answer": "Baltimore ran for 307 yards. Derrick Henry carried 36 times for 216 yards and four touchdowns, and Green Bay could not consistently stop him.",
+    "relevance_rule": "An article is relevant if it describes how Baltimore ran the ball, how Derrick Henry was used, or what Green Bay did poorly defending the run.",
+    "judgments": {
+      "5e7c9da38022751203a0586b6dd85ab6e14f7aeea610d58085ba8f8a65ca4626": 1
+    }
+  },
+  "TEST-15": {
+    "expected_answer": "Willis completed nine of 11 passes for 121 yards and a touchdown and ran for 44 yards after Love left with a concussion.",
+    "relevance_rule": "An article is relevant if it describes Willis's performance after replacing Love in the Week 16 overtime game.",
+    "judgments": {
+      "ce6b317c12c4ad0336101803797f6c3bdb36e146950dde6bcac8d1f76440a0ef": 1
+    }
+  },
+  "TEST-16": {
+    "expected_answer": "Love attacked on fourth down, including a boundary throw to Dontayvion Wicks for a touchdown after recognizing a look Green Bay had seen earlier.",
+    "relevance_rule": "An article is relevant if it describes Love's throws, matchups, receivers, or decisions that moved the ball against Detroit.",
+    "judgments": {
+      "1b71ff6373b4b6053edbab28a80894d062b6493e3cf7d5304e8c9c55cfd55cf2": 1
+    }
+  },
+  "TEST-17": {
+    "expected_answer": "New England mixed edge and interior pressure with disguised coverage. K’Lavon Chaisson had two sacks, including a strip-sack, and Marcus Jones got pressure as a blitzer.",
+    "relevance_rule": "An article is relevant if it explains how New England created pressure against Herbert or identifies the rushers, blitzes, or fronts that caused problems.",
+    "judgments": {
+      "bd415241e7e4bc108690fe7c2d341d7e78e30e63bfbbbb55760e0ca8b92b12cd": 1
+    }
+  },
+  "TEST-18": {
+    "expected_answer": "New England tried tight-end chips to help Will Campbell against Myles Garrett and used toss-action bootlegs to change Maye's launch point. Garrett still beat Campbell for two sacks, and some chip exchanges created space for Garrett.",
+    "relevance_rule": "An article is relevant if it explains pass-protection matchups, help, or play design, or shows where the plan failed against Cleveland's pass rush.",
+    "judgments": {
+      "3dcbed9a65d609fa086fdc5187bf750acdbc307cb348d837a84ad28d9b699976": 1
+    }
+  },
+  "TEST-19": {
+    "expected_answer": "James Cook did most of the damage on inside runs, with 82 yards on 15 inside carries. New England played more base defense to match Buffalo's heavy personnel but still had breakdowns in its run fits.",
+    "relevance_rule": "An article is relevant if it identifies how Buffalo ran the ball in Week 15 or explains what broke down in New England's run defense.",
+    "judgments": {
+      "bfcec4fa80aafa339a47efd6ef5b4774463b4a8db3cc67151b8bc3ed16fec064": 1
+    }
+  },
+  "TEST-20": {
+    "expected_answer": "New England paired tight man coverage with pressure from its tackles and extra rushers. Jarrett Stidham committed two turnovers under pressure, and the defense held Denver to 63 yards on called runs.",
+    "relevance_rule": "An article is relevant if it explains specific stops, takeaways, or schematic choices New England used against Denver.",
+    "judgments": {
+      "4143353ed88e04b75f2a2f101501e8c62a0840eed995b30c4f379cb7e4552507": 1
+    }
+  }
+}

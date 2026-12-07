@@ -1,0 +1,15 @@
+
+| Team | Recaps / games | Additional articles | Total articles | Official article series |
+| --- | ---: | --- | ---: | --- |
+| Arizona Cardinals (`ARI`) | 17 / 17 | | 17 | [Aftermath](https://www.azcardinals.com/news/time-for-rest-and-reset-for-cardinals-and-rams-aftermath) |
+| Baltimore Ravens (`BAL`) | 17 / 17 | 61 press conference transcripts | 78 | [Game Recap](https://www.baltimoreravens.com/news/derrick-henry-zay-flowers-lamar-jackson-ravens-bills-week-1-recap), [Transcripts](https://www.baltimoreravens.com/news/transcript-press-conference-1-13-26) |
+| Buffalo Bills (`BUF`) | 19 / 19 | | 19 | [Final Score](https://www.buffalobills.com/news/bills-41-ravens-40-final-score-game-recap-stats-to-know) |
+| Chicago Bears (`CHI`) | 19 / 19 | 13 coach takeaway articles | 32 | [Game Recap](https://www.chicagobears.com/news/game-recap), [5 Things](https://www.chicagobears.com/news/5-things-that-stood-out-to-ben-johnson-in-season-opener-minnesota-vikings-2025-week-1) |
+| Detroit Lions (`DET`) | 17 / 17 | 17 game previews | 34 | [Recap](https://www.detroitlions.com/news/recap-lions-at-packers-goff-teslaa-love-arnold), [5 Things to Watch](https://www.detroitlions.com/news/5-things-to-watch-lions-at-packers-hutchinson-williams-ratledge) |
+| Green Bay Packers (`GB`) | 18 / 18 | 18 game notes, 18 postgame analyses | 54 | [Game Recap](https://www.packers.com/news/game-recap-5-takeaways-from-packers-season-opening-victory-over-lions-week-1-2025), [Game Notes](https://www.packers.com/news/game-notes-explosive-plays-win-the-day-for-packers-passing-game-week-1-2025), [Rapid Reaction](https://www.packers.com/news/rapid-reaction-packers-qb-jordan-love-locked-and-loaded-as-season-begins-week-1-2025) |
+| Minnesota Vikings (`MIN`) | 17 / 17 | | 17 | [Game Observations](https://www.vikings.com/news/jj-mccarthy-debut-comeback-win-bears-game-observations) |
+| New England Patriots (`NE`) | 21 / 21 | 20 film reviews, 62 press conference transcripts, 18 postgame quote articles | 121 | [Game Observations](https://www.patriots.com/news/game-observations-8-takeaways-from-the-patriots-victory-over-the-bills-in-week-5), [After Further Review](https://www.patriots.com/news/after-further-review-breaking-down-qb-drake-maye-and-the-patriots-breakout-performance-vs-the-bills-in-week-5), [Transcripts and postgame quotes](https://www.patriots.com/news/transcripts) |
+| Philadelphia Eagles (`PHI`) | 18 / 18 | 18 postgame analyses | 36 | [Game Recap](https://www.philadelphiaeagles.com/news/cowboys-vs-eagles-game-recap-september-4-2025-nfl-week-1), [AAA Official Review](https://www.philadelphiaeagles.com/news/aaa-official-review-jihaad-campbell-makes-splash-in-nfl-debut) |
+| Seattle Seahawks (`SEA`) | 20 / 20 | 19 postgame quote and interview roundups | 39 | [Rapid Reactions](https://www.seahawks.com/news/rapid-reaction/), [What the Seahawks Said](https://www.seahawks.com/news/what-seahawks-said/) |
+| Tampa Bay Buccaneers (`TB`) | 17 / 17 | | 17 | [Rapid Reaction](https://www.buccaneers.com/news/bucs-win-atlanta-falcons-week-1-score-23-20) |
+| **Total** | **200 / 200** | **264 additional articles** | **464** | |

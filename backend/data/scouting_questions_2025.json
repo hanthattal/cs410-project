@@ -1,0 +1,182 @@
+[
+  {
+    "id": "DEV-01",
+    "split": "dev",
+    "team_id": "CHI",
+    "question": "what did ben johnson say the bears needed to clean up after the first vikings game?"
+  },
+  {
+    "id": "DEV-02",
+    "split": "dev",
+    "team_id": "CHI",
+    "question": "how did the bears get their run game going against the eagles?"
+  },
+  {
+    "id": "DEV-03",
+    "split": "dev",
+    "team_id": "MIN",
+    "question": "how did the vikings come back against the browns in london?"
+  },
+  {
+    "id": "DEV-04",
+    "split": "dev",
+    "team_id": "MIN",
+    "question": "what kept the vikings from finishing drives against the eagles?"
+  },
+  {
+    "id": "DEV-05",
+    "split": "dev",
+    "team_id": "SEA",
+    "question": "how did seattle get so much pressure on the jaguars?"
+  },
+  {
+    "id": "DEV-06",
+    "split": "dev",
+    "team_id": "SEA",
+    "question": "what went wrong for darnold in the first rams game?"
+  },
+  {
+    "id": "DEV-07",
+    "split": "dev",
+    "team_id": "GB",
+    "question": "how did the packers move the ball when the lions were focused on stopping josh jacobs?"
+  },
+  {
+    "id": "DEV-08",
+    "split": "dev",
+    "team_id": "GB",
+    "question": "why did the packers offense struggle against the eagles?"
+  },
+  {
+    "id": "DEV-09",
+    "split": "dev",
+    "team_id": "NE",
+    "question": "how did the patriots slow down josh allen in the first bills game?"
+  },
+  {
+    "id": "DEV-10",
+    "split": "dev",
+    "team_id": "NE",
+    "question": "what did the patriots change on offense to come back against the ravens?"
+  },
+  {
+    "id": "TEST-01",
+    "split": "test",
+    "team_id": "CHI",
+    "question": "how did the bears come back against green bay in the playoffs?"
+  },
+  {
+    "id": "TEST-02",
+    "split": "test",
+    "team_id": "CHI",
+    "question": "what did the bears defense do to force turnovers against the browns?"
+  },
+  {
+    "id": "TEST-03",
+    "split": "test",
+    "team_id": "CHI",
+    "question": "how did caleb williams handle pressure against the cowboys?"
+  },
+  {
+    "id": "TEST-04",
+    "split": "test",
+    "team_id": "CHI",
+    "question": "were the bears good at running the ball late in games in 2025?"
+  },
+  {
+    "id": "TEST-05",
+    "split": "test",
+    "team_id": "MIN",
+    "question": "are the minnesota vikings a blitzing team in 2025?"
+  },
+  {
+    "id": "TEST-06",
+    "split": "test",
+    "team_id": "MIN",
+    "question": "how did the vikings make things hard for jared goff on christmas?"
+  },
+  {
+    "id": "TEST-07",
+    "split": "test",
+    "team_id": "MIN",
+    "question": "what went wrong for the vikings on offense when seattle shut them out?"
+  },
+  {
+    "id": "TEST-08",
+    "split": "test",
+    "team_id": "MIN",
+    "question": "how much of the vikings offense ran through aaron jones against the giants?"
+  },
+  {
+    "id": "TEST-09",
+    "split": "test",
+    "team_id": "SEA",
+    "question": "what did seattle do on defense to shut out the vikings?"
+  },
+  {
+    "id": "TEST-10",
+    "split": "test",
+    "team_id": "SEA",
+    "question": "how did seattle come back in the second rams game?"
+  },
+  {
+    "id": "TEST-11",
+    "split": "test",
+    "team_id": "SEA",
+    "question": "how big of a part was jaxon smith-njigba in seattle’s win over washington?"
+  },
+  {
+    "id": "TEST-12",
+    "split": "test",
+    "team_id": "SEA",
+    "question": "what made it so hard for drake maye to move the ball in the super bowl?"
+  },
+  {
+    "id": "TEST-13",
+    "split": "test",
+    "team_id": "GB",
+    "question": "why couldn’t green bay close out the bears in the playoffs?"
+  },
+  {
+    "id": "TEST-14",
+    "split": "test",
+    "team_id": "GB",
+    "question": "why couldn’t the packers stop the run against baltimore?"
+  },
+  {
+    "id": "TEST-15",
+    "split": "test",
+    "team_id": "GB",
+    "question": "how did malik willis play after jordan love got hurt against the bears?"
+  },
+  {
+    "id": "TEST-16",
+    "split": "test",
+    "team_id": "GB",
+    "question": "how did jordan love attack the lions defense on thanksgiving?"
+  },
+  {
+    "id": "TEST-17",
+    "split": "test",
+    "team_id": "NE",
+    "question": "how did the patriots defense get after justin herbert in the playoffs?"
+  },
+  {
+    "id": "TEST-18",
+    "split": "test",
+    "team_id": "NE",
+    "question": "what did the patriots do to keep drake maye clean against the browns?"
+  },
+  {
+    "id": "TEST-19",
+    "split": "test",
+    "team_id": "NE",
+    "question": "why did buffalo have more success running the ball in the second patriots game?"
+  },
+  {
+    "id": "TEST-20",
+    "split": "test",
+    "team_id": "NE",
+    "question": "how did the patriots defense take over the afc championship game?"
+  }
+]
