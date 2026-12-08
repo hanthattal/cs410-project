@@ -2,6 +2,10 @@
 
 Scoutbook is a CS 410 search tool for scouting NFL opponents. Choose a team and ask a football question to find ranked game recaps, film reviews, interviews, and other articles from official team sites. The bundled 2025 dataset contains 464 articles across 11 teams, including the playoffs played in early 2026.
 
+## Motivation
+
+When coaches and players scout an opponent, a question like “How do they respond to a blitz?” can send them through several game recaps, film reviews, and interviews. Scoutbook gives them one place to search a team's coverage and jump to the original articles for evidence they can use in game preparation.
+
 ## Run the app
 
 Install Node.js 24, then run these commands from the repository root.
