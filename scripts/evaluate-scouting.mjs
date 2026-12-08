@@ -8,17 +8,17 @@ if (process.argv.length > 4 || !["dev", "test"].includes(split)) {
   throw new Error("Usage: npm run eval:scouting -- [dev|test] [review-file.json]");
 }
 
-const backend = fileURLToPath(new URL("../../backend/", import.meta.url));
-const reviewPath = resolve(output ?? resolve(backend, "evaluation", `scouting_${split}_review.json`));
+const projectRoot = fileURLToPath(new URL("../", import.meta.url));
+const reviewPath = resolve(output ?? resolve(projectRoot, "evaluation", `scouting_${split}_review.json`));
 const readJson = (path) => JSON.parse(readFileSync(path, "utf8"));
 const cutoff = 5;
-const articles = readFileSync(resolve(backend, "data/nfl_scouting_2025.jsonl"), "utf8")
+const articles = readFileSync(resolve(projectRoot, "data/nfl_scouting_2025.jsonl"), "utf8")
   .split(/\r?\n/)
   .filter((line) => line.trim())
   .map((line) => JSON.parse(line));
-const questions = readJson(resolve(backend, "data/scouting_questions_2025.json"))
+const questions = readJson(resolve(projectRoot, "data/scouting_questions_2025.json"))
   .filter((question) => question.split === split);
-const answerKey = readJson(resolve(backend, "data/scouting_qrels_2025.json"));
+const answerKey = readJson(resolve(projectRoot, "data/scouting_qrels_2025.json"));
 const index = createSearchIndex(articles);
 
 const ranked = questions.map(({ id, team_id, question }) => {

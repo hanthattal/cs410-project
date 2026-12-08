@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { createSearchIndex, type Article } from "./bm25";
 
-const corpusPath = resolve(process.cwd(), "../backend/data/nfl_scouting_2025.jsonl");
+const corpusPath = resolve(process.cwd(), "data/nfl_scouting_2025.jsonl");
 
 let index: Promise<ReturnType<typeof createSearchIndex>> | undefined;
 

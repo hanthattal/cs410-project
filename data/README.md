@@ -1,6 +1,6 @@
 # 2025 NFL scouting dataset
 
-The [2025 NFL scouting corpus](data/nfl_scouting_2025.jsonl) contains articles from 11 NFL teams. See [dataset coverage and sources](DATASET.md) for per-team counts, article series, and source links.
+The [2025 NFL scouting corpus](nfl_scouting_2025.jsonl) contains articles from 11 NFL teams. See [dataset coverage and sources](DATASET.md) for per-team counts, article series, and source links.
 
 Each UTF-8 JSON line represents one article. Use `team_id` to filter by team and `text` as the full article text for BM25. Paragraphs and text tables are retained. Each source link points to the article on the team website.
 
@@ -16,7 +16,7 @@ Each UTF-8 JSON line represents one article. Use `team_id` to filter by team and
 
 ## Evaluate retrieval
 
-Load [scouting questions](data/scouting_questions_2025.json) for the queries and [relevance judgments](data/scouting_qrels_2025.json) for grading. The answer key is keyed by query ID. It keeps the expected answer, a relevance rule, and a `judgments` object mapping article IDs to `1` for relevant or `0` for irrelevant. Each question starts with one verified positive example. An article ID absent from `judgments` is unjudged.
+Load [scouting questions](scouting_questions_2025.json) for the queries and [relevance judgments](scouting_qrels_2025.json) for grading. The answer key is keyed by query ID. It keeps the expected answer, a relevance rule, and a `judgments` object mapping article IDs to `1` for relevant or `0` for irrelevant. Each question starts with one verified positive example. An article ID absent from `judgments` is unjudged.
 
 After freezing BM25 settings, run the test queries and grade any unjudged results in the top five using the relevance rule. Articles can earn credit for supporting any substantive part of the answer. Once the top five are judged, divide the number marked `1` by five for each query and average across the 20 test queries. If a query returns fewer than five articles, keep five as the denominator. Keep the answer key out of the ranking inputs.
 
