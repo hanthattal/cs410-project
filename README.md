@@ -28,9 +28,20 @@ npm run eval:scouting -- test
 
 Use the 10 development questions to tune retrieval. Run the 20 held out test questions after freezing the settings. Both splits search the full corpus.
 
-The command reruns each query and calculates Precision@5 from the saved relevance labels. Each question contributes its number of relevant results divided by five, and the reported score is the average. The saved baseline scored **34% on development** and **38% on test**. For 19 of the 20 test questions, at least one relevant article appeared in the top five.
+The command reruns each query and calculates Precision@5 from the saved relevance labels. Each question contributes its number of relevant results divided by five, and the reported score is the average.
 
 The [development review](evaluation/scouting_dev_review.json) and [test review](evaluation/scouting_test_review.json) contain the ranked results, grading rules, and labels. To correct a judgment, edit its `relevant` field to `1` or `0`, then rerun the command. For a new ranking, give the evaluator a fresh filename, for example `npm run eval:scouting -- dev evaluation/dev-v2.json`. It seeds known labels from the [answer key](data/scouting_qrels_2025.json) and reports a score after all returned results have been judged.
+
+## Results
+
+We got a relevant article as the first result for **9 out of 10 dev questions (90%)** and **15 out of 20 test questions (75%)**. For most questions on both sets, the first article already gave us something useful.
+
+| Set | Relevant result ranked first | At least one relevant result in the top 5 | Precision@5 |
+| --- | ---: | ---: | ---: |
+| Dev | **9/10 (90%)** | 10/10 (100%) | 34% |
+| Test | **15/20 (75%)** | 19/20 (95%) | 38% |
+
+On the test set, we found something relevant in the top five for all but one question. Across all five spots per question, 38 out of 100 results were relevant. There’s still room to improve which articles show up after the first result.
 
 ## How it works
 
