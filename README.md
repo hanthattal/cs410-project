@@ -66,6 +66,3 @@ BM25 looks up the words in the question in an index built from the selected team
 | `team_id` | Required team abbreviation, such as `CHI` or `MIN`. |
 | `q` | Required query containing searchable terms, up to 500 characters. |
 | `limit` | Optional integer from 1 through 50. Defaults to 10. |
-
-
-Run `npm run lint` and `npm run build` from the repository root to validate changes.
