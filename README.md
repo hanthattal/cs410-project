@@ -22,25 +22,50 @@ npm run eval:scouting -- dev
 npm run eval:scouting -- test
 ```
 
-Use the 10 development questions to tune retrieval. Run the 20 held-out test questions after freezing the settings. Both splits search the full corpus.
+Use the 10 development questions to tune retrieval. Run the 20 held out test questions after freezing the settings. Both splits search the full corpus.
 
 The command reruns each query and calculates Precision@5 from the saved relevance labels. Each question contributes its number of relevant results divided by five, and the reported score is the average. The saved baseline scored **34% on development** and **38% on test**. For 19 of the 20 test questions, at least one relevant article appeared in the top five.
 
-The [development review](evaluation/scouting_dev_review.json) and [test review](evaluation/scouting_test_review.json) contain the ranked results, grading rules, and labels. To correct a judgment, edit its `relevant` field to `1` or `0`, then rerun the command.
+The [development review](evaluation/scouting_dev_review.json) and [test review](evaluation/scouting_test_review.json) contain the ranked results, grading rules, and labels. To correct a judgment, edit its `relevant` field to `1` or `0`, then rerun the command. For a new ranking, give the evaluator a fresh filename, for example `npm run eval:scouting -- dev evaluation/dev-v2.json`. It seeds known labels from the [answer key](data/scouting_qrels_2025.json) and reports a score after all returned results have been judged.
 
 ## How it works
 
-1. **Prepare the corpus.** The bundled snapshot came from official team news sitemaps and was filtered by season dates and recurring headline formats. The dataset stores [one article per JSONL line](data/nfl_scouting_2025.jsonl) with its text, source URL, and a stable ID based on that URL. The [dataset README](data/README.md) documents the schema.
-2. **Load the index.** The Next.js [search route](app/api/search/route.ts) accepts `team_id`, `q`, and an optional `limit`. The [corpus loader](lib/search/corpus.ts) reads the JSONL file on the first request and shares the in memory index across requests.
-3. **Rank articles.** The [TypeScript BM25 implementation](lib/search/bm25.ts) lowercases and tokenizes article bodies and queries, removes common stop words, and builds an inverted index for each team. It scores matching articles using term frequency, inverse document frequency, and document length normalization. Document frequency and average length come from the selected team's articles. The defaults are `k1 = 1.2` and `b = 0.75`.
-4. **Display and evaluate results.** The [search UI](app/scout-search.tsx) sends the selected team and question to the route and renders the ranked response. The [evaluation script](scripts/evaluate-scouting.mjs) calls the same ranker and uses the saved article IDs to grade the returned results.
+### Article collection
+
+The bundled [JSONL snapshot](data/nfl_scouting_2025.jsonl) came from official team news sitemaps, filtered by season dates and recurring headline formats. Each line stores one article with its full body, team, article type, title, publication time, and source URL. The article ID is a hash of the URL. The same ID connects a search result to its relevance labels. See the [dataset schema](data/README.md) and [team by team coverage](data/DATASET.md).
+
+| Article type | Count | Examples |
+| --- | ---: | --- |
+| Game recaps | 200 | Bears **Game Recap**, Vikings **Game Observations**, Seahawks **Rapid Reactions** |
+| Press conference transcripts | 123 | Patriots and Ravens written Q&A |
+| Postgame quotes | 37 | **What the Seahawks Said** and Patriots postgame quotes |
+| Postgame analysis | 36 | Eagles **Official Review** and Packers **Rapid Reaction** |
+| Film reviews | 20 | Patriots **After Further Review** |
+| Game notes | 18 | Packers **Game Notes** |
+| Game previews | 17 | Lions **5 Things to Watch** |
+| Coach takeaways | 13 | Bears **5 Things** |
+
+### From question to reslts
+
+1. The [React search form](app/scout-search.tsx) passes the team and question to the [client adapter](app/scouting-data.ts). The adapter encodes them as URL parameters and sends a `GET` request.
+2. The [Next.js search route](app/api/search/route.ts) validates the query and normalizes the team abbreviation to uppercase. It asks the corpus loader for the index and searches only the selected team's articles.
+3. The [corpus loader](lib/search/corpus.ts) reads the file and builds the index on the first request. It stores the promise in memory so simultaneous requests can share the same build. If loading fails, the next request can retry. Restart Next.js after replacing the corpus to load the new snapshot.
+4. The route returns the ranked article metadata, BM25 scores, and short excerpts from the start of each article. The client renders these in rank order and links to the original sources.
+
+### What the results look like
+
+BM25 looks up the words in the question in an index built from the selected team's article bodies. For example, when you select Chicago and search “how did the bears come back against green bay in the playoffs?”, the official wild card recap ranks first and Ben Johnson's takeaways rank second. Both describe how Chicago erased the deficit.
+
+
+### Search API
+
+`GET /api/search?team_id=CHI&q=pass+rush&limit=5` returns `team_id`, `query`, and a ranked `results` array. Each result includes an article ID, title, source URL, publication timestamp, article type, score, and snippet.
+
+| Parameter | Behavior |
+| --- | --- |
+| `team_id` | Required team abbreviation, such as `CHI` or `MIN`. |
+| `q` | Required query containing searchable terms, up to 500 characters. |
+| `limit` | Optional integer from 1 through 50. Defaults to 10. |
+
 
 Run `npm run lint` and `npm run build` from the repository root to validate changes.
-
-## Scouting search API
-
-The server builds an in-memory index from the [2025 article corpus](data/nfl_scouting_2025.jsonl) on first use. Restart the server after replacing the corpus.
-
-- `GET /api/search?team_id=CHI&q=pass+rush&limit=5` returns the team, query, and ranked results. Each result includes the article ID, title, source URL, publication timestamp, article type, score, and a short excerpt. The limit defaults to 10 and accepts 1 through 50.
-
-The [TypeScript ranker](lib/search/bm25.ts) uses full article text and computes BM25 statistics within each team. It defaults to `k1 = 1.2` and `b = 0.75`. Article IDs match the [relevance answer key](data/scouting_qrels_2025.json) for evaluation.
